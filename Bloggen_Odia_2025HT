@@ -1,0 +1,30 @@
+# Bloggen_Odia_2025HT
+
+A basic C# console application built as part of *Programmering 1* at Komvux.
+
+## Features
+- Menu-driven interface with options:
+  - Add blog posts (title + text)
+  - Display all posts
+  - Search posts by title
+  - Exit program
+- Stores posts in a `List<string[]>`
+- Case-insensitive search
+- Tracks number of searches performed
+
+## Lessons Learned
+- Working with arrays and lists
+- Implementing switch-case menus
+- Handling user input and validation
+- Basic search algorithms (linear search)
+- Structuring code with methods
+
+## How to Run
+1. Clone the repository
+2. Open in Visual Studio or VS Code
+3. Run with `dotnet run`
+
+## Next Steps
+- Replace `string[]` with a `BlogPost` class
+- Improve search efficiency
+- Add file persistence (save/load posts)
